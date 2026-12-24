@@ -1,3 +1,3 @@
-actualizado 2026-12-24 13:30:33 UTC | regla RH minuto 1 en papel (desde 23-dic)
-señales 330 | abiertas 34 | cerradas 296 | ganan 220 | ganancias +3872.00 / pérdidas -1424.08 | neto +2447.92 USD (20 por entrada, 6 %)
-este turno: eventos v4 leídos 14700, swaps de pools nuevos 3033, pools nuevos 63, errores RPC 0, último bloque 145666683
+actualizado 2026-12-24 14:25:35 UTC | regla RH minuto 1 en papel (desde 23-dic)
+señales 345 | abiertas 31 | cerradas 314 | ganan 233 | ganancias +4100.80 / pérdidas -1495.55 | neto +2605.25 USD (20 por entrada, 6 %)
+este turno: eventos v4 leídos 15305, swaps de pools nuevos 3332, pools nuevos 49, errores RPC 0, último bloque 145696216
